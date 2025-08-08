@@ -1,0 +1,37 @@
+name: app_carefacility
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_dotenv: ^5.2.1
+  intl: ^0.20.2
+  http: ^1.4.0
+  flutter_secure_storage: ^9.2.4
+  fl_chart: ^1.0.0
+  printing: ^5.14.2
+  pdf: ^3.11.3
+  image_picker: ^1.1.2
+  permission_handler: ^12.0.0+1
+  provider: ^6.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+
+  uses-material-design: true
+  assets:
+    - .env
